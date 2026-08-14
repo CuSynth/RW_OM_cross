@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=CAN_GND Pin=X1-5
+Removed Pin From Net: NetName=CAN_VCC Pin=X1-6
+Added Pin To Net: NetName=CAN_VCC Pin=X1-5
+Added Pin To Net: NetName=CAN_GND Pin=X1-6

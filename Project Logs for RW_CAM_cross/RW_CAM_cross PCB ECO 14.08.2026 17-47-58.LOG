@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=RW_power_GND Pin=X1-3
+Removed Pin From Net: NetName=RW_power_GND Pin=X1-4
+Added Pin To Net: NetName=RW_power_GND Pin=X1-1
+Added Pin To Net: NetName=RW_power_GND Pin=X1-2
+Change Net Name : Old Net Name=RW_power_GND New Net Name=RW_power
+Added Pin To Net: NetName=RW_power_GND Pin=P3-1
+Added Pin To Net: NetName=RW_power_GND Pin=P3-2
+Added Pin To Net: NetName=RW_power_GND Pin=X1-3
+Added Pin To Net: NetName=RW_power_GND Pin=X1-4
+Added Net: Name=RW_power_GND

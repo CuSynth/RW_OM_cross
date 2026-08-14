@@ -1,0 +1,122 @@
+Added Component: Designator=P1(53261-0871)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DataSheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.molex.com/pdm_docs/sd/532610671_sd.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Назначение"; Value = "Male Header, Pitch 1.25 mm, 1 x 8 Position, Height 3.4 mm, -40 to 85 degC, RoHS, Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Наименование"; Value = "53261-0871"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Потребление, Вт"; Value = "0.0"; VariantName = "[No Variations]"
+Added Component: Designator=P2(53261-0871)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DataSheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.molex.com/pdm_docs/sd/532610671_sd.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Назначение"; Value = "Male Header, Pitch 1.25 mm, 1 x 8 Position, Height 3.4 mm, -40 to 85 degC, RoHS, Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Наименование"; Value = "53261-0871"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Потребление, Вт"; Value = "0.0"; VariantName = "[No Variations]"
+Added Component: Designator=P3(53261-0471)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DataSheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.molex.com/pdm_docs/sd/532610471_sd.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Назначение"; Value = "Male Header, Pitch 1.25 mm, 1 x 4 Position, Height 3.4 mm, -40 to 85 degC, RoHS, Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Наименование"; Value = "PicoBlade_53261-0471"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Потребление, Вт"; Value = "0.0"; VariantName = "[No Variations]"
+Added Component: Designator=P4(53261-0871)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DataSheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.molex.com/pdm_docs/sd/532610671_sd.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Назначение"; Value = "Male Header, Pitch 1.25 mm, 1 x 8 Position, Height 3.4 mm, -40 to 85 degC, RoHS, Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Наименование"; Value = "53261-0871"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Потребление, Вт"; Value = "0.0"; VariantName = "[No Variations]"
+Added Component: Designator=P5(53261-0471)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DataSheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.molex.com/pdm_docs/sd/532610471_sd.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Назначение"; Value = "Male Header, Pitch 1.25 mm, 1 x 4 Position, Height 3.4 mm, -40 to 85 degC, RoHS, Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Наименование"; Value = "PicoBlade_53261-0471"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Потребление, Вт"; Value = "0.0"; VariantName = "[No Variations]"
+Added Component: Designator=P6(53261-0471)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DataSheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.molex.com/pdm_docs/sd/532610471_sd.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Назначение"; Value = "Male Header, Pitch 1.25 mm, 1 x 4 Position, Height 3.4 mm, -40 to 85 degC, RoHS, Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Наименование"; Value = "PicoBlade_53261-0471"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Потребление, Вт"; Value = "0.0"; VariantName = "[No Variations]"
+Added Component: Designator=X1(DS1013-20R)
+Add component (AddParameter): Name = "Назначение"; Value = "Header, 20-Pin, Dual row"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Наименование"; Value = "PLD2-20"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Потребление, Вт"; Value = "0,0"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=CAM_GND Pin=P5-4
+Added Pin To Net: NetName=CAM_GND Pin=P5-MP1
+Added Pin To Net: NetName=CAM_GND Pin=P5-MP2
+Added Pin To Net: NetName=CAM_GND Pin=X1-17
+Added Net: Name=CAM_GND
+Added Pin To Net: NetName=CAM_RX Pin=P5-3
+Added Pin To Net: NetName=CAM_RX Pin=X1-19
+Added Net: Name=CAM_RX
+Added Pin To Net: NetName=CAM_TX Pin=P5-2
+Added Pin To Net: NetName=CAM_TX Pin=X1-20
+Added Net: Name=CAM_TX
+Added Pin To Net: NetName=CAM_VCC Pin=P5-1
+Added Pin To Net: NetName=CAM_VCC Pin=X1-18
+Added Net: Name=CAM_VCC
+Added Pin To Net: NetName=CAN_GND Pin=P6-4
+Added Pin To Net: NetName=CAN_GND Pin=P6-MP1
+Added Pin To Net: NetName=CAN_GND Pin=P6-MP2
+Added Pin To Net: NetName=CAN_GND Pin=X1-5
+Added Net: Name=CAN_GND
+Added Pin To Net: NetName=CAN_H Pin=P6-2
+Added Pin To Net: NetName=CAN_H Pin=X1-7
+Added Net: Name=CAN_H
+Added Pin To Net: NetName=CAN_L Pin=P6-3
+Added Pin To Net: NetName=CAN_L Pin=X1-8
+Added Net: Name=CAN_L
+Added Pin To Net: NetName=CAN_VCC Pin=P6-1
+Added Pin To Net: NetName=CAN_VCC Pin=X1-6
+Added Net: Name=CAN_VCC
+Added Pin To Net: NetName=OM_1_PWR Pin=P2-1
+Added Pin To Net: NetName=OM_1_PWR Pin=P2-2
+Added Pin To Net: NetName=OM_1_PWR Pin=X1-9
+Added Net: Name=OM_1_PWR
+Added Pin To Net: NetName=OM_2_PWR Pin=P4-1
+Added Pin To Net: NetName=OM_2_PWR Pin=P4-2
+Added Pin To Net: NetName=OM_2_PWR Pin=X1-10
+Added Net: Name=OM_2_PWR
+Added Pin To Net: NetName=OM_GND Pin=P1-1
+Added Pin To Net: NetName=OM_GND Pin=P1-5
+Added Pin To Net: NetName=OM_GND Pin=P1-MP1
+Added Pin To Net: NetName=OM_GND Pin=P1-MP2
+Added Pin To Net: NetName=OM_GND Pin=P2-3
+Added Pin To Net: NetName=OM_GND Pin=P2-4
+Added Pin To Net: NetName=OM_GND Pin=P2-MP1
+Added Pin To Net: NetName=OM_GND Pin=P2-MP2
+Added Pin To Net: NetName=OM_GND Pin=P4-3
+Added Pin To Net: NetName=OM_GND Pin=P4-4
+Added Pin To Net: NetName=OM_GND Pin=X1-11
+Added Pin To Net: NetName=OM_GND Pin=X1-12
+Added Net: Name=OM_GND
+Added Pin To Net: NetName=RS_M_A Pin=P1-3
+Added Pin To Net: NetName=RS_M_A Pin=P2-5
+Added Pin To Net: NetName=RS_M_A Pin=P4-5
+Added Pin To Net: NetName=RS_M_A Pin=X1-13
+Added Net: Name=RS_M_A
+Added Pin To Net: NetName=RS_M_B Pin=P1-2
+Added Pin To Net: NetName=RS_M_B Pin=P2-6
+Added Pin To Net: NetName=RS_M_B Pin=P4-6
+Added Pin To Net: NetName=RS_M_B Pin=X1-14
+Added Net: Name=RS_M_B
+Added Pin To Net: NetName=RS_R_A Pin=P1-7
+Added Pin To Net: NetName=RS_R_A Pin=P2-7
+Added Pin To Net: NetName=RS_R_A Pin=P4-7
+Added Pin To Net: NetName=RS_R_A Pin=X1-15
+Added Net: Name=RS_R_A
+Added Pin To Net: NetName=RS_R_B Pin=P1-6
+Added Pin To Net: NetName=RS_R_B Pin=P2-8
+Added Pin To Net: NetName=RS_R_B Pin=P4-8
+Added Pin To Net: NetName=RS_R_B Pin=X1-16
+Added Net: Name=RS_R_B
+Added Pin To Net: NetName=RW_power_GND Pin=P3-3
+Added Pin To Net: NetName=RW_power_GND Pin=P3-4
+Added Pin To Net: NetName=RW_power_GND Pin=P3-MP1
+Added Pin To Net: NetName=RW_power_GND Pin=P3-MP2
+Added Pin To Net: NetName=RW_power_GND Pin=X1-3
+Added Pin To Net: NetName=RW_power_GND Pin=X1-4
+Added Net: Name=RW_power_GND
+Added Pin To Net: NetName=RW_power Pin=P3-1
+Added Pin To Net: NetName=RW_power Pin=P3-2
+Added Pin To Net: NetName=RW_power Pin=X1-1
+Added Pin To Net: NetName=RW_power Pin=X1-2
+Added Net: Name=RW_power
+Added Class: Name=RW_CAM_cross
