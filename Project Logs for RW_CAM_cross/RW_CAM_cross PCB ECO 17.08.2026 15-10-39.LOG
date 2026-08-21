@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=OM_GND Pin=P1-MP1
+Removed Pin From Net: NetName=OM_GND Pin=P1-MP2
+Removed Pin From Net: NetName=OM_GND Pin=P2-MP1
+Removed Pin From Net: NetName=OM_GND Pin=P2-MP2
+Removed Pin From Net: NetName=RW_power Pin=P3-MP1
+Removed Pin From Net: NetName=RW_power Pin=P3-MP2
+Removed Pin From Net: NetName=CAM_GND Pin=P5-MP1
+Removed Pin From Net: NetName=CAM_GND Pin=P5-MP2
+Removed Pin From Net: NetName=CAN_GND Pin=P6-MP1
+Removed Pin From Net: NetName=CAN_GND Pin=P6-MP2

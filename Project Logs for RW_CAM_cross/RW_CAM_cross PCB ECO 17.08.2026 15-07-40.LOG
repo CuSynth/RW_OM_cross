@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=OM_GND Pin=P4-3
+Removed Pin From Net: NetName=OM_GND Pin=P4-4
+Removed Pin From Net: NetName=RS_M_A Pin=P4-5
+Removed Pin From Net: NetName=RS_M_B Pin=P4-6
+Removed Pin From Net: NetName=RS_R_A Pin=P4-7
+Removed Pin From Net: NetName=RS_R_B Pin=P4-8
+Removed Pin From Net: NetName=OM_GND Pin=P4-MP1
+Removed Pin From Net: NetName=OM_GND Pin=P4-MP2
+Removed Member From Class: ClassName=RW_CAM_cross Member=P4
